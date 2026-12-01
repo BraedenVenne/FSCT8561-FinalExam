@@ -1,0 +1,5 @@
+secret.key
+server.crt
+server.key
+test-image.jpg
+modules/__pycache__
